@@ -35,5 +35,5 @@ For each line in the range replace a match of the pattern with the string where:
     * i : Ignore case for the pattern.
     * I : Don't ignore case for the pattern.
 
-playing with the errors.txt file (static analysis).
+playing with the errors.txt file (static analysis) ---> 
 :% s/^CA[0-9]\{4\}/CAXXXX/
