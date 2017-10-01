@@ -40,4 +40,4 @@ playing with the errors.txt file (static analysis) --->
 
 # exercise : 
 * remove CA2 -> CA.
-* 
+* replace the 3 numbers with three X's
