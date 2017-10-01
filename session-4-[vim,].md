@@ -1,14 +1,16 @@
 # review
 * library : collection of functions , classes and definitions used to  
 
-# 
+# VIM
 * meta data : is data about the data, an example is the HTML tags , describes the content.
 
 another example is the difference between the .doc and the .txt files..the .doc have more meta data about the characters.
 
-we will be just using txt files.
+we will be just using plain txt files to write our code.
 
-* Hello World in VI .. 
+and lets check out VI.
+
+## Hello World in VI .. 
 
 the modes..
 * i => insert mode.
