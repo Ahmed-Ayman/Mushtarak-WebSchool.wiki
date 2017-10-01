@@ -37,3 +37,7 @@ For each line in the range replace a match of the pattern with the string where:
 
 playing with the errors.txt file (static analysis) ---> 
 :% s/^CA[0-9]\{4\}/CAXXXX/
+
+# exercise : 
+* remove CA2 -> CA.
+* 
