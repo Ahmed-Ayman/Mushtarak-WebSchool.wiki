@@ -12,8 +12,8 @@ we will be just using txt files.
 
 the modes..
 * i => insert mode.
-* esc => back to the options mode.
-
+* esc => back to the commands/options mode.
+* 
 some vim options : 
 1. y => copying.
 2. p => pasting.
@@ -24,4 +24,11 @@ some vim options :
 7. dw => delete word.
 8. $ => until the end of the line.
 9. ^ => until the beginning of the line.
-10. 
+10. ctrl + w => save file.
+11. Substitution : 
+  * *:range s[ubstitute]/pattern/string/cgiI*
+For each line in the range replace a match of the pattern with the string where:
+    * c : Confirm each substitution
+    * g : Replace all occurrences in the line (without g - only first).
+    * i : Ignore case for the pattern.
+    * I : Don't ignore case for the pattern.
