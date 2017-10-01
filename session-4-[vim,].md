@@ -34,3 +34,5 @@ For each line in the range replace a match of the pattern with the string where:
     * g : Replace all occurrences in the line (without g - only first).
     * i : Ignore case for the pattern.
     * I : Don't ignore case for the pattern.
+
+playing with the errors.txt file
